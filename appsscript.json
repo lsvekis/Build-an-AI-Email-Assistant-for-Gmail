@@ -1,0 +1,25 @@
+{
+  "timeZone": "America/Toronto",
+  "dependencies": {},
+  "exceptionLogging": "STACKDRIVER",
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/gmail.addons.execute",
+    "https://www.googleapis.com/auth/gmail.addons.current.message.readonly",
+    "https://www.googleapis.com/auth/gmail.readonly",
+    "https://www.googleapis.com/auth/script.external_request"
+  ],
+  "addOns": {
+    "gmail": {
+      "name": "AI Email Assistant",
+      "logoUrl": "https://www.gstatic.com/images/icons/material/system/2x/mail_outline_black_48dp.png",
+      "contextualTriggers": [
+        {
+          "unconditional": {},
+          "onTriggerFunction": "onGmailMessageOpen"
+        }
+      ],
+      "primaryColor": "#3F51B5",
+      "secondaryColor": "#FFFFFF"
+    }
+  }
+}
